@@ -1,0 +1,13 @@
+{
+  "extends": "@expo/tsconfig/tsconfig.base",
+  "compilerOptions": {
+    "jsx": "react-jsx", // or "react-native" if older setup
+    "allowJs": true,
+    "esModuleInterop": true,
+    "moduleResolution": "node",
+    "target": "esnext",
+    "module": "esnext",
+    "strict": true,
+    "skipLibCheck": true
+  }
+}
